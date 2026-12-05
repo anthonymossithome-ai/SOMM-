@@ -207,7 +207,7 @@ tailwind.config = {
 <!-- ================= CITAÇÃO ================= -->
 <section class="mx-auto max-w-4xl px-6 py-24 text-center md:py-32">
   <p class="reveal font-serif text-3xl italic leading-tight md:text-5xl">
-    “A moda é a única arte dentro da qual se pode viver.”
+    “dae neguinho.”
   </p>
   <p class="mt-8 text-[11px] uppercase tracking-[0.4em] text-muted">— Carta da editora</p>
 </section>
